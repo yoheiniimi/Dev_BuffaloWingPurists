@@ -356,6 +356,35 @@
       color: var(--muted);
     }
 
+    .philosophy {
+      max-width: 720px;
+      margin: 28px auto;
+      padding: 24px clamp(16px, 4vw, 28px) 6px;
+      text-align: start;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+    }
+
+    .philosophy h2,
+    .philosophy strong {
+      color: var(--gold);
+    }
+
+    .philosophy h2 {
+      margin-bottom: 16px;
+      font-size: 1.25rem;
+    }
+
+    .philosophy h2 span {
+      display: block;
+    }
+
+    .philosophy [lang="en"].philosophy-copy {
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+    }
+
     .cta {
       display: inline-block;
       margin-top: 8px;
@@ -415,14 +444,14 @@
     <section class="card">
 
       <header>
-        <div class="eyebrow">Preserving the Original</div>
+        <div class="eyebrow" lang="en">Preserving the Original.</div>
 
-        <h1>
+        <h1 lang="en">
           Buffalo Wing<br />
           Purists
         </h1>
 
-        <div class="chapter">Japan Chapter</div>
+        <div class="chapter" lang="en">Japan Chapter</div>
 
         <div class="jp-title">
           バッファローウイングピュアリスト 日本支部
@@ -430,7 +459,7 @@
       </header>
 
       <section class="mission">
-        <div class="lang-block">
+        <div class="lang-block" lang="en">
           <div class="lang-label">English</div>
 
           <p class="lead">
@@ -458,7 +487,7 @@
       </section>
 
       <section class="principles core-rules" id="core-rules" aria-labelledby="core-rules-title" data-score-items="5">
-        <h2 class="section-title" id="core-rules-title">The Five Core Rules</h2>
+        <h2 class="section-title" id="core-rules-title" lang="en">The Five Core Rules</h2>
 
         <!-- Evaluation contract: only these five data-scored="true" rules determine
              compliance: 5/5 = 100%. Status and notes are separate fields.
@@ -491,7 +520,9 @@
             <div class="rule-number">04</div>
             <h3 class="rule-title" lang="en">No Additives</h3>
             <p class="rule-summary" lang="en">No added saltiness, sweetness, acidity, aroma, or richness beyond the classic Buffalo Wing composition.</p>
-            <p lang="ja">クラシックなBuffalo Wingの構成を超えて、塩味・甘味・酸味・香り・油脂感を追加しない。</p><p lang="en">Includes culinary additions; excludes frying oil and Gold Standard butter.</p><p lang="ja">食品表示上の添加物に限らず、料理への追加全般が対象。揚げ油とGold Standardのバターは除きます。</p>
+            <p lang="ja">クラシックなBuffalo Wingの構成を超えて、塩味・甘味・酸味・香り・油脂感を追加しない。</p>
+            <p lang="en">Includes culinary additions; excludes frying oil and Gold Standard butter.</p>
+            <p lang="ja">食品表示上の添加物に限らず、料理への追加全般が対象。揚げ油とGold Standardのバターは除きます。</p>
           </article>
           <!-- No Additives covers culinary additions, not just legally defined food additives:
                salt, sugar, honey, extra vinegar/lemon, garlic, spices, smoke flavor,
@@ -512,7 +543,7 @@
       </section>
 
       <section class="standards" id="sauce-standard" data-related-rule="no-compromise" aria-labelledby="sauce-standard-title">
-        <h2 class="section-title" id="sauce-standard-title">Purists' Sauce Standard</h2>
+        <h2 class="section-title" id="sauce-standard-title" lang="en">Purists' Sauce Standard</h2>
         <div class="standard-intro">
           <p lang="en">The sauce reference for Core Rule 03: No Compromise.</p>
           <p lang="ja">必須ルール03「No Compromise」のソース基準です。</p>
@@ -520,14 +551,14 @@
 
         <div class="standard-grid">
           <article class="standard-card gold" data-sauce-tier="gold">
-            <div class="standard-label">Gold Standard</div>
+            <div class="standard-label" lang="en">Gold Standard</div>
             <h3 lang="en">Frank's RedHot Original<br />+<br />Melted Butter</h3>
             <p lang="en">The classic recipe. Our highest standard.</p>
             <p lang="ja">Frank's RedHot Original＋溶かしバター。保存・継承するクラシックレシピとして、最上位に置きます。</p>
           </article>
 
           <article class="standard-card recognized" data-sauce-tier="ready-made">
-            <div class="standard-label">Recognized Ready-Made Option</div>
+            <div class="standard-label" lang="en">Recognized Ready-Made Option</div>
             <h3 lang="en">Frank's RedHot Buffalo Wings Sauce</h3>
             <p lang="en">A practical, shelf-stable, ready-made Buffalo sauce option; not Original + real butter, and not the Gold Standard recipe.</p>
             <p lang="ja">保存性と実用性を考慮した完成済みのBuffalo Sauceとして認めます。Original＋本物のバターという伝統的レシピそのものではなく、Gold Standardとは区別します。</p>
@@ -535,14 +566,14 @@
         </div>
 
         <div class="outside-standard">
-          <strong>Outside the Standard / 基準の対象外</strong>
+          <strong><span lang="en">Outside the Standard</span> / 基準の対象外</strong>
           <p lang="en">Other brands and Buffalo-style adaptations are not Gold Standard. Added flavors fall outside the classic composition preserved by BWP.</p>
           <p lang="ja">他社製ソースやBuffalo風の別系統のソースはGold Standardに含めません。味や香りを追加したものは、BWPが保存するクラシックな型とは異なります。</p>
         </div>
       </section>
 
       <section class="optional-standard" id="optional-standard" data-rule-id="optional-standard" data-scored="false" aria-labelledby="optional-standard-title">
-        <h2 class="section-title" id="optional-standard-title">Optional Standard</h2>
+        <h2 class="section-title" id="optional-standard-title" lang="en">Optional Standard</h2>
         <div class="optional-intro">
           <p lang="en">Not required. No deduction if absent. All five Core Rules met = 100%: a complete Classic Buffalo Wing, with or without sides.</p>
           <p lang="ja">必須ではなく、無くても減点しません。付け合わせの有無にかかわらず、必須5ルールをすべて満たせば100%の完全なClassic Buffalo Wingです。</p>
@@ -550,7 +581,7 @@
 
         <div class="optional-grid">
           <article class="optional-card recognized">
-            <div class="optional-label">Traditional Accompaniments</div>
+            <div class="optional-label" lang="en">Traditional Accompaniments</div>
             <h3 lang="en">Celery + Blue Cheese Dressing</h3>
             <p lang="ja">セロリ＋ブルーチーズソース</p>
             <p lang="en">The traditional pairing. BWP does not prescribe a dressing recipe.</p>
@@ -569,7 +600,7 @@
       <section class="statement">
         <p lang="en">BWP preserves a classic form; we do not rate deliciousness or attack others' cooking. “Outside the Standard” means outside the form we preserve, not bad or wrong.</p>
         <p lang="ja">BWPは料理の美味しさを採点したり、他店や他人の料理を攻撃したりする団体ではありません。「Outside the Standard」は、保存・継承する型とは異なるという意味で、「まずい」「間違い」ではありません。</p>
-        <p>
+        <p lang="en">
           Our classic Buffalo Wing tradition,
           practiced and preserved in Japan.
         </p>
@@ -579,8 +610,26 @@
           型を日本で守り、伝えます。
         </p>
 
+        <section class="philosophy" id="philosophy" aria-labelledby="philosophy-title">
+          <h2 id="philosophy-title">
+            名称と記憶
+            <span lang="en">Names and Memory</span>
+          </h2>
+
+          <p>冬の雨に濡れた森の落ち葉を思わせる、プーアル茶の深い発酵の香り。旅先で飲んだあのお茶にもう一度出会いたいとき、覚えていた名前が手掛かりになります。料理の名前にも、時間と場所を越えて、その味に人を導く役割があります。</p>
+          <p>同じ名前で異なる味が広まると、かつての味を探す人も、初めて原典を求める人も、たどり着きにくくなります。原典を受け継ぎながら、新しい味にはその個性が伝わる名前を付ける。そうすれば、クラシックな味を探す人にも、新しい味を楽しむ人にも、名前が手掛かりになります。</p>
+          <p><strong>名前を守ることは、記憶への道を守ることである。</strong> BWPは、クラシック・バッファローウイングを求める人が、これからもその味に出会えるように、原典を日本で守り、伝えます。</p>
+
+          <div class="philosophy-copy" lang="en">
+            <p>The deep, fermented aroma of pu-erh tea can bring to mind fallen leaves in a forest after winter rain. If you want to find the tea you once drank on a journey, its name gives you a place to start. The name of a dish can do the same, guiding you back to a taste across time and distance.</p>
+            <p>When different flavors become known by the same name, it gets harder to find the original, whether you remember the taste or are looking for it for the first time. We can carry on the original and give a new flavor a name that reflects its character. That way, names can guide people to both the classic and the new.</p>
+            <p><strong>Preserving a name keeps the path to memory open.</strong> BWP carries on the classic Buffalo wing tradition in Japan so that people who seek that taste can continue to find it.</p>
+          </div>
+        </section>
+
         <a
           class="cta"
+          lang="en"
           href="https://facebook.com"
           target="_blank"
           rel="noopener noreferrer"
@@ -589,7 +638,7 @@
         </a>
       </section>
 
-      <footer>
+      <footer lang="en">
         © 2026 Buffalo Wing Purists - Japan Chapter
       </footer>
 
